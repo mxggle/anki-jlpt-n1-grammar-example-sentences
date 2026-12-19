@@ -1,4 +1,9 @@
 <div class="card-front">
   <div class="lesson-info">{{LessonInfo}}</div>
   <div class="sentence-placeholder">{{FrontSentence}}</div>
+  {{#Translation}}
+  <button type="button" class="toggle-translation"
+    onclick="event.stopPropagation();this.nextElementSibling.classList.toggle('show')">翻译</button>
+  <div class="translation front-translation">{{Translation}}</div>
+  {{/Translation}}
 </div>

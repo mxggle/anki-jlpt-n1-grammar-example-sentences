@@ -80,6 +80,33 @@
   border-top: 1px solid #EDF2F7;
 }
 
+/* Front-side translation toggle button */
+.toggle-translation {
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  color: #4A5568;
+  background: #EDF2F7;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  padding: 8px 32px;
+  margin-top: 5px;
+  cursor: pointer;
+}
+
+.toggle-translation:hover {
+  background: #E2E8F0;
+}
+
+/* Translation stays hidden on the front until the button toggles it */
+.front-translation {
+  display: none;
+}
+
+.front-translation.show {
+  display: block;
+}
+
 /* Interactive elements: Audio */
 .audio-section {
   margin: 20px 0;
@@ -190,6 +217,12 @@
 .nightMode .translation, .night_mode .translation {
   border-top-color: #4A5568;
   color: #CBD5E0;
+}
+
+.nightMode .toggle-translation, .night_mode .toggle-translation {
+  background: #1A202C;
+  color: #A0AEC0;
+  border-color: #4A5568;
 }
 
 .nightMode .grammar-section, .nightMode .additional-notes, .nightMode .detailed-section, .nightMode .vocabulary-section,
